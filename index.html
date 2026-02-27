@@ -2,34 +2,173 @@
 <html lang="en">
 <head>
   <title></title>
+   <!-- <link rel="stylesheet" href="style.css"> -->
   <style>
-* {
+    * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body{
-  font-family: sens-serif;
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
   color: #333;
   max-width: 1200px;
   margin: 0 auto;
   padding: 20px;
-  background-color: #f8f9fa;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
 }
 
-header{
+
+header {
   text-align: center;
   margin-bottom: 20px;
 }
 
-header img{
-  transtion: transform 0.3s ease;
+header img {
+  transition: transform 0.3s ease;
 }
 
-header img:hover{
+header img:hover {
   transform: scale(1.05);
+}
+
+
+nav {
+  background: linear-gradient(135deg, #07335E, #0a4a7a);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255,255,255,0.2);
+  transform: translateY(-2px);
+}
+
+
+#post {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+  border-left: 5px solid #07335E;
+}
+
+#post h3 {
+  color: #07335E;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+#post i {
+  display: block;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+#post p {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+#post a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: linear-gradient(135deg, #07335E, #0a4a7a);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+#post a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(7, 51, 94, 0.3);
+}
+
+
+#price {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.card_price {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  text-align: center;
+  border: 1px solid rgba(7, 51, 94, 0.1);
+}
+
+.card_price:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(7, 51, 94, 0.2);
+}
+
+.card_price img {
+  border-radius: 10px;
+  margin-bottom: 15px;
+  width: 210px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card_price p {
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.card_price b {
+  display: block;
+  margin: 15px 0;
+  font-size: 1.5rem;
+  color: #07335E;
+}
+
+.card_price button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #07335E, #0a4a7a);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card_price button:hover {
+  background: linear-gradient(135deg, #0a4a7a, #07335E);
+  transform: scale(1.02);
 }
     </style>
 </head>
@@ -115,4 +254,3 @@ header img:hover{
     <a href="https://vk.com/"><img src="https://i.pinimg.com/736x/9f/cd/45/9fcd45332d8c6e8f7607d402c92b2ec5.jpg" style="border-radius: 90px;" width="40px" height="40px" alt="Сообщество ВК"></a>
   </footer>
 </body>
-</html>
